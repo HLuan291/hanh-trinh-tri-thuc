@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Hành Trình Tri Thức",
-  description: "Trò chơi giáo dục vui nhộn dành cho học sinh tiểu học.",
+  title: "Ô chữ bí mật",
+  description: "Trò chơi ô chữ tương tác dành cho lớp học.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
